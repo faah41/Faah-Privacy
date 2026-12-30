@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark }
+  body { width: 240px; margin: 16px; font: 14px system-ui, sans-serif }
+  h1 { font-size: 18px; margin: 0 0 12px }
+  label { display: flex; justify-content: space-between; align-items: center; margin: 10px 0 }
+  p { font-size: 12px; opacity: .7 }
+</style>
+<h1>Faah Privacy</h1>
+<button id="enabled" style="width:100%;padding:10px;border:0;border-radius:8px;color:#fff;font:600 15px system-ui;cursor:pointer"></button>
+<label>Blur typing box <input type="checkbox" id="typing"></label>
+<label>Hide notification text <input type="checkbox" id="notify"></label>
+<label>Blur this site <input type="checkbox" id="site"></label>
+<label>Blur AI chats <input type="checkbox" id="ai"></label>
+<label>Blur whole page (this site) <input type="checkbox" id="full"></label>
+<label>Blur every website <input type="checkbox" id="all"></label>
+<label>Strength <input type="range" id="blur" min="3" max="30"></label>
+<p>Shortcut: Alt+Shift+F</p>
+<hr>
+<p>Faah Corporation<br>Developer: Md. Fuad Hasan<br><a href="mailto:faahcorporation@gmail.com" target="_blank">faahcorporation@gmail.com</a></p>
+<script src="sites.js"></script><script src="popup.js"></script>
